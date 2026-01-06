@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<StringMap
+  NeedsRefreshCorrection="false">
+  <Entry
+    Status="Untranslated">
+  <Key>ConceptAfter</Key>
+  <OldValue>ConceptAfter</OldValue>
+  <NewValue>ConceptAfter</NewValue>
+</Entry>
+  <Entry
+    Status="Untranslated">
+  <Key>ConceptBefore</Key>
+  <OldValue>ConceptBefore</OldValue>
+  <NewValue>ConceptBefore</NewValue>
+</Entry>
+</StringMap>

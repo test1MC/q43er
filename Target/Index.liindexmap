@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<StringMap
+  NeedsRefreshCorrection="false">
+  <Entry
+    Status="Untranslated">
+  <Key>IndexAfter</Key>
+  <OldValue>IndexAfter</OldValue>
+  <NewValue>IndexAfter</NewValue>
+</Entry>
+  <Entry
+    Status="Untranslated">
+  <Key>IndexBefore</Key>
+  <OldValue>IndexBefore</OldValue>
+  <NewValue>IndexBefore</NewValue>
+</Entry>
+</StringMap>

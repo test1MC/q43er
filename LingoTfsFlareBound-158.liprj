@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LingoProject TargetLanguage="ar" xml:lang="ar" SourceLanguage="en-us" FileFormatVersion="6" CreatedInVersion="10" flattenSnippets="false" SourceControlBound="false">
+    <ProjectFile Source="Target/imageName1.flprj" Target="Target/imageName1.flprj" />
+</LingoProject>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" MadCap:lastBlockDepth="2" MadCap:lastHeight="1425" MadCap:lastWidth="1072" xml:space="preserve">
+    <head>
+        <link href="Resources/Stylesheets/Styles.css" rel="stylesheet" type="text/css" />
+    </head>
+    <body>
+        <h1>砻קยด7ตว融</h1>
+        <p><MadCap:keyword term="IndexBefore" />砻קยด8ตว融</p>
+        <p>砻קยด9ตว融<MadCap:keyword term="IndexAfter" /></p>
+        <p><MadCap:concept term="ConceptBefore" />砻קยด10ตว融</p>
+        <p>砻קยด11ตว融<MadCap:concept term="ConceptAfter" /></p>
+        <p>砻קยด12ตว融</p>
+        <p>砻קยด13ตว融</p>
+        <p><img src="Resources/Images/01.PNG" />砻קยด14ตว融</p>
+        <p>砻קยด15ตว融<img src="Resources/Images/01.PNG" /></p>
+        <p>砻קยด16ตว融</p>
+        <p>砻קยด17ตว融<object src="https://www.youtube.com/watch?v=ykKaHmh5flE" style="width: 232px;height: 186px;"></object></p>
+        <p><MadCap:qrCode>砻קยด5ตว融</MadCap:qrCode>砻קยด18ตว融</p>
+        <p>砻קยด19ตว融<MadCap:qrCode>砻קยด6ตว融</MadCap:qrCode></p>
+        <p>&#160;</p>
+        <p>砻קยด20ตว融</p>
+        <p>砻קยด21ตว融</p>
+        <p>&#160;</p>
+    </body>
+</html>
